@@ -1,0 +1,19 @@
+TEST STATISTICO: sentiment pre-Giubileo vs Giubileo
+=======================================================
+
+Recensioni pre-Giubileo: n = 4742
+  Media: 0.8351
+  Deviazione standard: 0.3274
+
+Recensioni Giubileo: n = 2525
+  Media: 0.8485
+  Deviazione standard: 0.3177
+
+Differenza tra le medie: 0.0134
+
+Welch's t-test (due campioni indipendenti, varianze non assunte uguali):
+  t-statistic = 1.6970
+  p-value = 0.0898
+
+Interpretazione (soglia di significativita' convenzionale: 0.05):
+  p-value >= 0.05 -> la differenza NON e' statisticamente significativa: non si puo' escludere che sia dovuta al caso.
